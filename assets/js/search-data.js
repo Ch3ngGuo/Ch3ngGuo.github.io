@@ -369,7 +369,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-mmsimprior-learning-simulation-priors-for-data-efficient-and-generalizable-real-world-radar-based-human-motion-reconstruction-is-now-available-on-arxiv",
           title: 'Our paper mmSimPrior: Learning Simulation Priors for Data-Efficient and Generalizable Real-World Radar-based Human...',
           description: "",
-          section: "News",},{id: "news-our-paper-monocular-models-are-strong-learners-for-multi-view-human-mesh-recovery-was-accepted-to-eccv-2026-as-an-oral-presentation",
+          section: "News",},{id: "news-our-paper-monocular-models-are-strong-learners-for-multi-view-human-mesh-recovery-was-accepted-to-eccv-2026-as-an-oral-presentation-tada",
           title: 'Our paper Monocular Models are Strong Learners for Multi-View Human Mesh Recovery was...',
           description: "",
           section: "News",},{id: "news-our-paper-zero-fi-zero-shot-wi-fi-based-human-activity-recognition-via-contrastive-signal-language-alignment-is-now-available-on-arxiv",
@@ -378,7 +378,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-omnisenmo-a-unified-multisensory-language-model-for-generalizable-human-motion-estimation-understanding-and-prediction-is-now-available-on-arxiv",
           title: 'Our paper OmniSenMo: A Unified Multisensory Language Model for Generalizable Human Motion Estimation,...',
           description: "",
-          section: "News",},{id: "news-our-paper-mmsimprior-learning-simulation-priors-for-data-efficient-and-generalizable-real-world-radar-based-human-motion-reconstruction-was-accepted-to-aaai-2027",
+          section: "News",},{id: "news-our-paper-mmsimprior-learning-simulation-priors-for-data-efficient-and-generalizable-real-world-radar-based-human-motion-reconstruction-was-accepted-to-aaai-2027-tada",
           title: 'Our paper mmSimPrior: Learning Simulation Priors for Data-Efficient and Generalizable Real-World Radar-based Human...',
           description: "",
           section: "News",},{
